@@ -1,0 +1,290 @@
+.mod-panel {
+  padding: 1.5rem;
+  max-width: 900px;
+  position: relative;
+}
+
+.mod-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+
+.mod-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0;
+}
+
+.mod-refresh-btn {
+  padding: 0.5rem 1rem;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: #374151;
+  transition: background 0.15s;
+}
+
+.mod-refresh-btn:hover { background: #e5e7eb; }
+
+/* Toast */
+.mod-toast {
+  position: fixed;
+  top: 1.25rem;
+  right: 1.25rem;
+  z-index: 1000;
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.mod-toast--success { background: #d1fae5; color: #065f46; border: 1px solid #6ee7b7; }
+.mod-toast--error   { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+
+/* Tabs */
+.mod-tabs {
+  display: flex;
+  gap: 0.5rem;
+  border-bottom: 2px solid #e5e7eb;
+  margin-bottom: 1.25rem;
+}
+
+.mod-tab {
+  padding: 0.6rem 1.25rem;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #6b7280;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.mod-tab:hover { color: #374151; }
+
+.mod-tab.active {
+  color: #667eea;
+  border-bottom-color: #667eea;
+}
+
+.mod-tab-badge {
+  background: #ef4444;
+  color: white;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.1rem 0.45rem;
+  line-height: 1.4;
+}
+
+/* Filter bar */
+.mod-filter-bar {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.mod-filter-btn {
+  padding: 0.4rem 0.9rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  background: white;
+  font-size: 0.83rem;
+  color: #6b7280;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.mod-filter-btn:hover { background: #f9fafb; }
+
+.mod-filter-btn.active {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+/* Driver cards grid */
+.mod-drivers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+/* Driver card */
+.mod-driver-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.mod-driver-card--pending_review { border-left: 4px solid #f59e0b; }
+.mod-driver-card--approved        { border-left: 4px solid #22c55e; }
+.mod-driver-card--rejected        { border-left: 4px solid #ef4444; opacity: 0.85; }
+
+.mod-driver-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.mod-driver-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 0.1rem;
+}
+
+.mod-driver-email {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+.mod-driver-status {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: white;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.mod-driver-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.mod-field {
+  font-size: 0.84rem;
+  color: #374151;
+}
+
+.mod-label {
+  color: #9ca3af;
+  margin-right: 0.3rem;
+}
+
+.mod-field--rejected { color: #991b1b; }
+
+.mod-driver-actions,
+.mod-cancel-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.mod-btn {
+  padding: 0.45rem 0.9rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.83rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s, background 0.15s;
+}
+
+.mod-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.mod-btn--approve { background: #22c55e; color: white; }
+.mod-btn--approve:hover:not(:disabled) { background: #16a34a; }
+
+.mod-btn--reject { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+.mod-btn--reject:hover:not(:disabled) { background: #fecaca; }
+
+.mod-btn--ghost { background: #f3f4f6; color: #374151; border: 1px solid #e5e7eb; }
+
+.mod-reject-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #f1f5f9;
+}
+
+.mod-reject-input {
+  padding: 0.55rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.mod-reject-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Cancellations */
+.mod-cancellations-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.mod-cancel-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-left: 4px solid #f59e0b;
+  border-radius: 10px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.mod-cancel-route {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #1f2937;
+}
+
+.mod-cancel-from, .mod-cancel-to { color: #667eea; }
+.mod-cancel-arrow { color: #9ca3af; }
+
+.mod-cancel-driver,
+.mod-cancel-comment { font-size: 0.87rem; color: #374151; }
+
+.mod-cancel-comment {
+  background: #fef9c3;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #fde68a;
+  color: #92400e;
+}
+
+.mod-cancel-date {
+  font-size: 0.78rem;
+  color: #9ca3af;
+}
+
+/* States */
+.mod-loading, .mod-empty {
+  padding: 2rem;
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.95rem;
+}

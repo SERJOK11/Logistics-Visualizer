@@ -1,0 +1,259 @@
+.shipment-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  transition: box-shadow 0.3s;
+}
+
+.shipment-card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.shipment-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #eee;
+}
+
+.shipment-route {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+  flex-wrap: wrap;
+  word-break: break-word;
+}
+
+.route-from,
+.route-to {
+  color: #667eea;
+}
+
+.route-arrow {
+  color: #999;
+}
+
+.shipment-card-badges {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.shipment-status {
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  color: white;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.shipment-edit-btn {
+  background: none;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 0.2rem 0.4rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+  line-height: 1;
+}
+
+.shipment-edit-btn:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+.shipment-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.shipment-info-row {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.info-item {
+  display: flex;
+  gap: 0.5rem;
+  flex: 1;
+  min-width: 150px;
+}
+
+.info-label {
+  font-weight: 500;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.info-value {
+  color: #333;
+  font-size: 0.9rem;
+}
+
+/* Pool publish/unpublish */
+.shipment-pool-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-top: 1rem;
+  border-top: 1px solid #f1f5f9;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.shipment-publish-btn {
+  padding: 0.45rem 1rem;
+  background: #8b5cf6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.shipment-publish-btn:hover:not(:disabled) { background: #7c3aed; }
+.shipment-publish-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.shipment-unpublish-btn {
+  padding: 0.45rem 1rem;
+  background: #f1f5f9;
+  color: #374151;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.shipment-unpublish-btn:hover:not(:disabled) { background: #e2e8f0; }
+.shipment-unpublish-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.shipment-in-pool-badge {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #8b5cf6;
+  background: #f5f3ff;
+  border: 1px solid #ddd6fe;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+}
+
+/* Take requests panel */
+.take-requests-panel {
+  margin-top: 0.75rem;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 0.75rem;
+}
+
+.take-requests-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: #667eea;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0;
+}
+
+.take-requests-toggle:hover { color: #5568d3; }
+
+.take-requests-list {
+  margin-top: 0.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.take-requests-msg {
+  font-size: 0.85rem;
+  color: #9ca3af;
+  margin: 0;
+  padding: 0.35rem 0;
+}
+
+.take-request-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.6rem 0.75rem;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  flex-wrap: wrap;
+}
+
+.take-request-item--approved { background: #f0fdf4; border-color: #bbf7d0; }
+.take-request-item--rejected { background: #fef2f2; border-color: #fecaca; opacity: 0.8; }
+
+.take-request-driver {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.take-request-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.take-request-phone,
+.take-request-vehicle {
+  font-size: 0.78rem;
+  color: #6b7280;
+}
+
+.take-request-actions {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.take-req-btn {
+  padding: 0.35rem 0.75rem;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.take-req-btn--approve { background: #22c55e; color: white; }
+.take-req-btn--approve:hover { background: #16a34a; }
+.take-req-btn--reject { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+.take-req-btn--reject:hover { background: #fecaca; }
+
+.take-req-status {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.take-requests-history {
+  margin-top: 0.35rem;
+}
+
+.take-requests-history-toggle {
+  font-size: 0.8rem;
+  color: #9ca3af;
+  cursor: pointer;
+}
+
